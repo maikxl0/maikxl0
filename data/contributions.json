@@ -1,19 +1,19 @@
 {
   "username": "maikxl0",
-  "generated_at": "2026-12-31T14:41:50+00:00",
+  "generated_at": "2027-01-01T15:05:59+00:00",
   "range": {
     "from": "2025-12-28",
-    "to": "2026-12-31"
+    "to": "2027-01-01"
   },
   "stats": {
-    "total": 198,
-    "days_tracked": 369,
-    "active_days": 166,
+    "total": 199,
+    "days_tracked": 370,
+    "active_days": 167,
     "busiest_day": {
       "date": "2026-08-03",
       "count": 20
     },
-    "current_streak": 16,
+    "current_streak": 17,
     "longest_streak": 120,
     "daily_average": 0.54,
     "monthly": {
@@ -29,7 +29,8 @@
       "2026-09": 30,
       "2026-10": 31,
       "2026-11": 30,
-      "2026-12": 29
+      "2026-12": 30,
+      "2027-01": 0
     }
   },
   "days": [
@@ -1875,6 +1876,11 @@
     },
     {
       "date": "2026-12-31",
+      "count": 1,
+      "level": 2
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "level": 0
     }
